@@ -1,0 +1,4 @@
+interface:
+  display_name: "Git Commit Memory"
+  short_description: "Standardize Git commits and commit memory notes."
+  default_prompt: "Use $git-commit-memory to prepare a Conventional Commit with commit memory notes."
